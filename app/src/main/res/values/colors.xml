@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo y pantalla -->
+    <color name="color_fondo">#FF000000</color>
+    <color name="color_superficie">#FF121212</color>
+    <color name="color_display_principal">#FFFFFFFF</color>
+    <color name="color_display_secundario">#FF8E8A99</color>
+
+    <!-- Botones de operadores (+, -, ×, ÷, =) -->
+    <color name="color_operador">#E1BEE7</color>
+    <color name="color_operador_presionado">#D1AED7</color>
+    <color name="color_operador_texto">#FF4A148C</color>
+
+    <!-- Botones de control (⌫, AC, %) -->
+    <color name="color_funcion">#D1C4E9</color>
+    <color name="color_funcion_presionado">#C1B4D9</color>
+    <color name="color_funcion_texto">#FF311B92</color>
+
+    <!-- Botones numéricos -->
+    <color name="color_numero">#FF2C2C2E</color>
+    <color name="color_numero_presionado">#FF3A3A3C</color>
+    <color name="color_numero_texto">#FFFFFFFF</color>
+
+    <!-- Botones científicos (horizontal) -->
+    <color name="color_cientifica">#FF212121</color>
+    <color name="color_cientifica_presionado">#FF303030</color>
+    <color name="color_cientifica_texto">#FFE8E8E8</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

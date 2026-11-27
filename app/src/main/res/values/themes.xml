@@ -1,0 +1,68 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base aplicacion-->
+    <style name="Base.Theme.Calculadora" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@color/color_fondo</item>
+        <item name="android:navigationBarColor">@color/color_fondo</item>
+        <item name="android:windowBackground">@color/color_fondo</item>
+    </style>
+
+    <style name="Theme.Calculadora" parent="Base.Theme.Calculadora" />
+
+    <!-- Estilo base para botones circulares de calculadora -->
+    <style name="BotonCalculadora" parent="Widget.Material3.Button">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="cornerRadius">100dp</item>
+        <item name="android:textColor">@color/color_numero_texto</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- Botones numéricos (0-9 y punto) -->
+    <style name="BotonCalculadora.Numero">
+        <item name="backgroundTint">@color/color_numero</item>
+        <item name="android:textColor">@color/color_numero_texto</item>
+    </style>
+
+    <!-- Botones de operadores (+, -, ×, ÷, =) -->
+    <style name="BotonCalculadora.Operador">
+        <item name="backgroundTint">@color/color_operador</item>
+        <item name="android:textColor">@color/color_operador_texto</item>
+        <item name="android:textSize">32sp</item>
+    </style>
+
+    <!-- Botones de funciones superiores (AC, +/-, %) -->
+    <style name="BotonCalculadora.Funcion">
+        <item name="backgroundTint">@color/color_funcion</item>
+        <item name="android:textColor">@color/color_funcion_texto</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+
+    <!-- Botones de modo científico (sin, cos, tan, ln, √, etc.) -->
+    <style name="BotonCalculadora.Cientifica">
+        <item name="backgroundTint">@color/color_cientifica</item>
+        <item name="android:textColor">@color/color_cientifica_texto</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Variantes para orientación -->
+    <style name="BotonCalculadora.LandNumero" parent="BotonCalculadora.Numero">
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="BotonCalculadora.LandOperador" parent="BotonCalculadora.Operador">
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="BotonCalculadora.LandFuncion" parent="BotonCalculadora.Funcion">
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="BotonCalculadora.LandCientifica" parent="BotonCalculadora.Cientifica">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+</resources>
